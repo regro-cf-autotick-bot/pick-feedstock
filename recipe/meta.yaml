@@ -6,13 +6,13 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pick-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pick-{{ version }}.tar.gz
   sha256: 96920ebcfb9b8b6c2e50d9f211a700e5036611904169587a5a9245a645637a0d
 
 build:
   skip: true  # [py<36 or win]
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 2
 
 requirements:
   host:
